@@ -1,0 +1,21 @@
+{
+  "name": "prevue",
+  "displayName": "Prevue — 3D & BIM Review",
+  "version": "1.2.0",
+  "description": "Review Revit (.rvt), Rhino (.3dm), SketchUp (.skp), IFC, DXF, DWG, and GLB models in Prevue. Run clash detection, clearance checks, quantity takeoffs, section cuts, and BCF/PDF markup exports.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Spacio Techtonics",
+    "url": "https://prevue.spaciotechtonics.info"
+  },
+  "homepage": "https://prevue.spaciotechtonics.info",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SpacioTechTonics/prevue-mcp"
+  },
+  "suggestedPrompts": [
+    "Inspect the active model and list layers, rooms, units, and object counts",
+    "Detect geometric clashes between Structure and MEP layers with 0.05m tolerance",
+    "Calculate quantity takeoffs grouped by material and export a BCF markup archive"
+  ]
+}
