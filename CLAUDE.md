@@ -28,7 +28,7 @@ Active Prevue Browser Viewer Tab (https://prevue.spaciotechtonics.info)
 
 ## Key Files
 
-- `server.json` — Official MCP Registry manifest (`io.github.SpacioTechTonics/prevue-mcp`).
+- `server.json` — Official MCP Registry manifest (`io.github.SPACIO-TECHTONICS/prevue-mcp`).
 - `README.md` — Public documentation, quick-connect snippets, and tool overview.
 - `REVIEWER_GUIDE.md` — Cold-start testing steps and OAuth/security notes for marketplace reviewers.
 - `RELEASING.md` — Checklist for version bumps and publishing to the Official MCP Registry.

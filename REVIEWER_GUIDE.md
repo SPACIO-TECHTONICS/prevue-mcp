@@ -3,7 +3,7 @@
 ## Endpoints & Links
 - **Streamable HTTP endpoint (canonical):** `https://prevue.spaciotechtonics.info/mcp`
 - **SSE endpoint (legacy):** `https://prevue.spaciotechtonics.info/sse`
-- **Documentation:** `https://github.com/SpacioTechTonics/prevue-mcp#readme`
+- **Documentation:** `https://github.com/SPACIO-TECHTONICS/prevue-mcp#readme`
 - **Privacy Policy:** `https://prevue.spaciotechtonics.info/privacy` (also in [`docs/privacy.md`](docs/privacy.md))
 
 ## How to Test Cold Start

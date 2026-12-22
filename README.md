@@ -5,7 +5,7 @@ Official remote Model Context Protocol (MCP) server hub and registry metadata fo
 Prevue MCP is a **hosted remote MCP server** using **OAuth 2.0 over HTTPS**. No local server setup, Docker container, or API key is required.
 
 - **Streamable HTTP Endpoint (canonical):** `https://prevue.spaciotechtonics.info/mcp`
-- **Documentation:** [README.md](README.md) (`https://github.com/SpacioTechTonics/prevue-mcp#readme`)
+- **Documentation:** [README.md](README.md) (`https://github.com/SPACIO-TECHTONICS/prevue-mcp#readme`)
 - **Privacy Policy:** `https://prevue.spaciotechtonics.info/privacy` ([docs/privacy.md](docs/privacy.md))
 - **Reviewer Guide:** [REVIEWER_GUIDE.md](REVIEWER_GUIDE.md)
 - **Tool Reference:** [docs/tools.md](docs/tools.md)
@@ -18,10 +18,10 @@ Prevue MCP is a **hosted remote MCP server** using **OAuth 2.0 over HTTPS**. No 
 
 | Client | Repository |
 | :--- | :--- |
-| **Google Antigravity (AGY)** | [SpacioTechTonics/prevue-plugin-antigravity](https://github.com/SpacioTechTonics/prevue-plugin-antigravity) |
-| **OpenAI Codex** | [SpacioTechTonics/prevue-plugin-codex](https://github.com/SpacioTechTonics/prevue-plugin-codex) |
-| **Claude Code** | [SpacioTechTonics/prevue-plugin-claude-code](https://github.com/SpacioTechTonics/prevue-plugin-claude-code) |
-| **Cursor** | [SpacioTechTonics/prevue-plugin-cursor](https://github.com/SpacioTechTonics/prevue-plugin-cursor) |
+| **Google Antigravity (AGY)** | [SPACIO-TECHTONICS/prevue-plugin-antigravity](https://github.com/SPACIO-TECHTONICS/prevue-plugin-antigravity) |
+| **OpenAI Codex** | [SPACIO-TECHTONICS/prevue-plugin-codex](https://github.com/SPACIO-TECHTONICS/prevue-plugin-codex) |
+| **Claude Code** | [SPACIO-TECHTONICS/prevue-plugin-claude-code](https://github.com/SPACIO-TECHTONICS/prevue-plugin-claude-code) |
+| **Cursor** | [SPACIO-TECHTONICS/prevue-plugin-cursor](https://github.com/SPACIO-TECHTONICS/prevue-plugin-cursor) |
 
 ---
 

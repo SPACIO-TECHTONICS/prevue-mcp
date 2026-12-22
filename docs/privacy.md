@@ -47,4 +47,4 @@ When you connect an AI client (for example, Anthropic Claude, OpenAI Codex, or G
 For privacy questions, data deletion requests, or security reports, contact **Spacio Techtonics** via:
 
 - Website: [https://prevue.spaciotechtonics.info](https://prevue.spaciotechtonics.info)
-- Repository Issues: [https://github.com/SpacioTechTonics/prevue-mcp/issues](https://github.com/SpacioTechTonics/prevue-mcp/issues)
+- Repository Issues: [https://github.com/SPACIO-TECHTONICS/prevue-mcp/issues](https://github.com/SPACIO-TECHTONICS/prevue-mcp/issues)

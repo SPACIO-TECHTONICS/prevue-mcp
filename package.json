@@ -21,11 +21,11 @@
   "author": "Spacio Techtonics",
   "homepage": "https://prevue.spaciotechtonics.info",
   "bugs": {
-    "url": "https://github.com/SpacioTechTonics/prevue-mcp/issues"
+    "url": "https://github.com/SPACIO-TECHTONICS/prevue-mcp/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/SpacioTechTonics/prevue-mcp.git"
+    "url": "https://github.com/SPACIO-TECHTONICS/prevue-mcp.git"
   },
   "scripts": {
     "validate": "node -e \"JSON.parse(require('fs').readFileSync('server.json','utf8')); console.log('server.json OK')\""
