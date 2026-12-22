@@ -43,9 +43,25 @@ Active Prevue Browser Viewer Tab (https://prevue.spaciotechtonics.info)
 # Validate server.json parses cleanly
 npm run validate
 
-# Publish updated metadata to the Official MCP Registry
+# Tag and push to trigger automated GitHub Actions OIDC publish
+git tag v1.2.0
+git push origin v1.2.0
+
+# Publish manually (if needed)
 npx @modelcontextprotocol/publisher publish
 ```
+
+## Versioning & Release Rule
+
+**Always bump the version every time you push a commit to `main`:**
+1. Update `version` in both `server.json` and `package.json` using semantic versioning (`MAJOR.MINOR.PATCH`).
+2. Commit and push the change to `main`.
+3. Create and push the matching version tag to trigger `.github/workflows/publish-mcp.yml`:
+   ```powershell
+   git tag v<X.Y.Z>
+   git push origin v<X.Y.Z>
+   ```
+4. Sync the matching version in the 4 client plugin repositories when tool definitions or metadata change.
 
 ## Rules & Guardrails
 

@@ -4,8 +4,10 @@ Official remote Model Context Protocol (MCP) server hub and registry metadata fo
 
 Prevue MCP is a **hosted remote MCP server** using **OAuth 2.0 over HTTPS**. No local server setup, Docker container, or API key is required.
 
+- **Version:** `v1.2.0`
+- **Registry ID:** `io.github.SPACIO-TECHTONICS/prevue-mcp`
 - **Streamable HTTP Endpoint (canonical):** `https://prevue.spaciotechtonics.info/mcp`
-- **Documentation:** [README.md](README.md) (`https://github.com/SPACIO-TECHTONICS/prevue-mcp#readme`)
+- **Documentation:** `https://prevue.spaciotechtonics.info/docs`
 - **Privacy Policy:** `https://prevue.spaciotechtonics.info/privacy` ([docs/privacy.md](docs/privacy.md))
 - **Reviewer Guide:** [REVIEWER_GUIDE.md](REVIEWER_GUIDE.md)
 - **Tool Reference:** [docs/tools.md](docs/tools.md)
