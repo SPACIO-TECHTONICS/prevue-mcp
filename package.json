@@ -28,6 +28,6 @@
     "url": "https://github.com/SPACIO-TECHTONICS/prevue-mcp.git"
   },
   "scripts": {
-    "validate": "node -e \"JSON.parse(require('fs').readFileSync('server.json','utf8')); console.log('server.json OK')\""
+    "validate": "node -e \"const fs=require('fs');const s=JSON.parse(fs.readFileSync('server.json','utf8'));const p=JSON.parse(fs.readFileSync('package.json','utf8'));if(s.version!==p.version){console.error('Version mismatch:',s.version,'vs',p.version);process.exit(1);}console.log('server.json OK (v'+s.version+')');\""
   }
 }
