@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "info.spaciotechtonics/prevue-mcp",
+  "name": "io.github.SpacioTechTonics/prevue-mcp",
   "title": "Prevue 3D & BIM Review",
   "description": "Remote MCP server for Prevue. Review Revit, Rhino, SketchUp, and IFC models with clash detection, clearance checks, quantity takeoffs, section cuts, and BCF/PDF exports.",
   "version": "1.2.0",

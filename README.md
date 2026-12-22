@@ -1,21 +1,31 @@
 # Prevue MCP Server — BIM & 3D Model Review for AI Agents
 
-Official Model Context Protocol (MCP) server and agent plugin for **[Prevue](https://prevue.spaciotechtonics.info)** by **Spacio Techtonics**.
+Official remote Model Context Protocol (MCP) server hub and registry metadata for **[Prevue](https://prevue.spaciotechtonics.info)** by **Spacio Techtonics**.
 
-Connect **Claude**, **OpenAI Codex**, **Google Antigravity**, **Cursor**, and **VS Code** to review **Revit (`.rvt`)**, **Rhino (`.3dm`)**, **SketchUp (`.skp`)**, **IFC (`.ifc`)**, **DXF**, **DWG**, and **GLB** models directly inside your browser session.
+Prevue MCP is a **hosted remote MCP server** using **OAuth 2.0 over HTTPS**. No local server setup, Docker container, or API key is required.
 
-- **Remote Endpoint:** `https://prevue.spaciotechtonics.info/mcp`
-- **Authentication:** OAuth 2.0 over HTTPS (no API keys to paste)
+- **Streamable HTTP Endpoint (canonical):** `https://prevue.spaciotechtonics.info/mcp`
+- **Documentation:** [README.md](README.md) (`https://github.com/SpacioTechTonics/prevue-mcp#readme`)
+- **Privacy Policy:** `https://prevue.spaciotechtonics.info/privacy` ([docs/privacy.md](docs/privacy.md))
+- **Reviewer Guide:** [REVIEWER_GUIDE.md](REVIEWER_GUIDE.md)
+- **Tool Reference:** [docs/tools.md](docs/tools.md)
+- **Release Guide:** [RELEASING.md](RELEASING.md)
 - **License:** GPL-3.0 (see [LICENSE](LICENSE))
 
 ---
 
-## Quick Install
+## Official Client Plugins
 
-### Google Antigravity (`agy`)
-```powershell
-agy plugin install https://github.com/SpacioTechTonics/prevue-mcp
-```
+| Client | Repository |
+| :--- | :--- |
+| **Google Antigravity (AGY)** | [SpacioTechTonics/prevue-plugin-antigravity](https://github.com/SpacioTechTonics/prevue-plugin-antigravity) |
+| **OpenAI Codex** | [SpacioTechTonics/prevue-plugin-codex](https://github.com/SpacioTechTonics/prevue-plugin-codex) |
+| **Claude Code** | [SpacioTechTonics/prevue-plugin-claude-code](https://github.com/SpacioTechTonics/prevue-plugin-claude-code) |
+| **Cursor** | [SpacioTechTonics/prevue-plugin-cursor](https://github.com/SpacioTechTonics/prevue-plugin-cursor) |
+
+---
+
+## Quick Connect
 
 ### VS Code / GitHub Copilot (`.vscode/mcp.json`)
 ```json
@@ -47,6 +57,8 @@ Add `https://prevue.spaciotechtonics.info/mcp` as a remote MCP connector and com
 
 ## Capabilities
 
+Supported formats: **Revit (`.rvt`)**, **Rhino (`.3dm`)**, **SketchUp (`.skp`)**, **IFC (`.ifc`)**, **DXF**, **DWG**, and **GLB**.
+
 | Category | Tools |
 | :--- | :--- |
 | **Model & Project Management** | `list_projects`, `open_model`, `link_model`, `unlink_model`, `align_model`, `get_active_model`, `list_rooms`, `navigate_home` |
@@ -69,13 +81,6 @@ Add `https://prevue.spaciotechtonics.info/mcp` as a remote MCP connector and com
 
 ---
 
-## Security & Privacy
-
-- All connections use HTTPS and OAuth 2.0 authentication.
-- Tool calls act only on your authenticated Prevue account and active browser viewer session.
-
----
-
 ## License
 
-This repository (plugin manifests, documentation, and skills) is licensed under the **GNU General Public License v3.0**. See [LICENSE](LICENSE) for details.
+This repository (registry manifest, documentation, and templates) is licensed under the **GNU General Public License v3.0**. See [LICENSE](LICENSE) for details.

@@ -1,0 +1,33 @@
+{
+  "name": "@spaciotechtonics/prevue-mcp",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Official remote MCP server hub and registry metadata for Prevue 3D & BIM Review",
+  "keywords": [
+    "prevue",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "bim",
+    "aec",
+    "revit",
+    "rhino3d",
+    "sketchup",
+    "ifc",
+    "clash-detection",
+    "quantity-takeoff"
+  ],
+  "license": "GPL-3.0-only",
+  "author": "Spacio Techtonics",
+  "homepage": "https://prevue.spaciotechtonics.info",
+  "bugs": {
+    "url": "https://github.com/SpacioTechTonics/prevue-mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SpacioTechTonics/prevue-mcp.git"
+  },
+  "scripts": {
+    "validate": "node -e \"JSON.parse(require('fs').readFileSync('server.json','utf8')); console.log('server.json OK')\""
+  }
+}

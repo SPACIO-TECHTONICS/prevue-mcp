@@ -1,0 +1,31 @@
+# Dependencies & build output
+node_modules/
+build/
+dist
+bin/
+
+# Caches
+.cache
+.yarn/cache
+.eslintcache
+
+# Editor folders
+.cursor
+.vscode/
+.idea/
+
+# Environment & secrets
+.env
+.env.*
+
+# Logs & temp files
+*.log
+*.tmp
+
+# Local reference repos
+notion-mcp-server/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
